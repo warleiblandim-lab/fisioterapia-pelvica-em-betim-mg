@@ -314,48 +314,48 @@ p{line-height:1.7}
 
 /* ═══ SEÇÃO 2 — cards fundo branco clean ═══ */
 .section-sit{
-  background:linear-gradient(180deg,#fff 0%,var(--bg-alt) 100%);
+  background:linear-gradient(160deg,#F8F4FC 0%,#EDE8F5 50%,#F3EEF8 100%);
   padding:80px 0;
 }
 .sit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-bottom:52px}
 .sit-card{
-  background:#fff;
-  border:1.5px solid rgba(139,111,174,.14);
+  background:linear-gradient(145deg,#2D1B4E 0%,#3D2460 100%);
+  border:1px solid rgba(201,168,224,.18);
   border-radius:var(--r-lg);padding:28px;
   transition:all .35s ease;
   position:relative;overflow:hidden;
-  box-shadow:0 2px 16px rgba(139,111,174,.07);
+  box-shadow:0 4px 24px rgba(45,27,78,.22);
 }
 .sit-card::before{
   content:'';position:absolute;top:0;left:0;right:0;height:3px;
-  background:linear-gradient(90deg,var(--primary),var(--accent));
+  background:linear-gradient(90deg,var(--accent),var(--primary));
   opacity:0;transition:opacity .35s;
   border-radius:var(--r-lg) var(--r-lg) 0 0;
 }
 .sit-card:hover{
-  border-color:rgba(139,111,174,.35);
   transform:translateY(-5px);
-  box-shadow:0 14px 40px rgba(139,111,174,.18);
+  box-shadow:0 16px 48px rgba(45,27,78,.38);
+  border-color:rgba(201,168,224,.35);
 }
 .sit-card:hover::before{opacity:1}
 .sit-ic{
   width:48px;height:48px;
-  background:linear-gradient(135deg,var(--secondary),rgba(201,168,224,.4));
+  background:rgba(255,255,255,.12);
   border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;
-  border:1px solid rgba(139,111,174,.18);
+  border:1px solid rgba(255,255,255,.18);
 }
-.sit-ic svg{width:22px;height:22px;stroke:var(--primary);fill:none;stroke-width:1.8}
-.sit-card p{font-size:.9rem;color:#4B5563;line-height:1.75}
-.sit-card p strong{color:var(--primary-deep);font-weight:700;display:block;margin-bottom:6px;font-family:var(--font-h);font-size:.95rem}
+.sit-ic svg{width:22px;height:22px;stroke:var(--accent);fill:none;stroke-width:1.8}
+.sit-card p{font-size:.9rem;color:rgba(255,255,255,.8);line-height:1.75}
+.sit-card p strong{color:#fff;font-weight:700;display:block;margin-bottom:6px;font-family:var(--font-h);font-size:.95rem}
 .id-cta-text{
   text-align:center;padding:36px 40px;
-  background:linear-gradient(135deg,var(--secondary) 0%,rgba(201,168,224,.25) 100%);
-  border-radius:var(--r-lg);border:1.5px solid rgba(139,111,174,.2);
+  background:linear-gradient(135deg,rgba(45,27,78,.08) 0%,rgba(139,111,174,.12) 100%);
+  border-radius:var(--r-lg);border:1.5px solid rgba(139,111,174,.25);
   position:relative;
 }
 .id-cta-text::before{
   content:'"';position:absolute;top:-10px;left:32px;
-  font-family:var(--font-h);font-size:5rem;color:var(--accent);opacity:.3;line-height:1;
+  font-family:var(--font-h);font-size:5rem;color:var(--primary);opacity:.2;line-height:1;
 }
 .id-cta-text p{font-size:1.05rem;color:var(--primary-deep);font-weight:500;line-height:1.75;font-style:italic}
 .sec-hdr-dark .lbl{color:var(--primary)}
