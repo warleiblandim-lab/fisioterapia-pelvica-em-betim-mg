@@ -155,6 +155,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   --secondary:#F3EEF8;
   --accent:#C9A8E0;
   --accent-green:#7FB069;
+  --cta:#25D366;
+  --cta-hover:#1EBE5A;
   --bg:#FFFFFF;
   --bg-alt:#F8F4FC;
   --text:#2D2D2D;
@@ -196,13 +198,14 @@ p{line-height:1.7}
 .btn:hover::after{transform:translateX(100%);}
 
 .btn-primary{
-  background:linear-gradient(135deg,#1DA851 0%,var(--cta) 55%,#4CD97B 100%);
+  background:var(--cta);
   color:#fff;
-  box-shadow:0 4px 20px rgba(37,211,102,.35);
+  box-shadow:0 4px 20px rgba(37,211,102,.4);
 }
 .btn-primary:hover{
+  background:var(--cta-hover);
   transform:translateY(-2px);
-  box-shadow:0 8px 32px rgba(37,211,102,.55),0 0 0 3px rgba(37,211,102,.25);
+  box-shadow:0 8px 32px rgba(37,211,102,.6),0 0 0 3px rgba(37,211,102,.2);
 }
 
 .btn-outline{border:2px solid rgba(255,255,255,.45);color:#fff}
@@ -219,22 +222,24 @@ p{line-height:1.7}
 }
 /* Botão WhatsApp → verde paleta Michelle */
 .btn-wa{
-  background:linear-gradient(135deg,#1DA851 0%,var(--cta) 55%,#4CD97B 100%);
+  background:var(--cta);
   color:#fff;
-  box-shadow:0 4px 20px rgba(37,211,102,.35);
+  box-shadow:0 4px 20px rgba(37,211,102,.4);
 }
 .btn-wa:hover{
+  background:var(--cta-hover);
   transform:translateY(-2px);
-  box-shadow:0 8px 32px rgba(37,211,102,.55),0 0 0 3px rgba(37,211,102,.25);
+  box-shadow:0 8px 32px rgba(37,211,102,.6),0 0 0 3px rgba(37,211,102,.2);
 }
 
 /* WhatsApp float — verde nativo (reconhecimento de marca) */
 .wa-float-btn{
-  background:linear-gradient(135deg,#1DA851,var(--cta));
+  background:var(--cta);
   box-shadow:0 4px 20px rgba(37,211,102,.5);
   animation:pulse-wa 3s infinite;
 }
 .wa-float-btn:hover{
+  background:var(--cta-hover);
   transform:scale(1.1);
   box-shadow:0 6px 28px rgba(37,211,102,.7);
   animation:none;
