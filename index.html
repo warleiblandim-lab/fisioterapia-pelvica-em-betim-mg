@@ -686,7 +686,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a href="#depoimentos" class="mob-link">Depoimentos</a>
   <a href="#como-funciona" class="mob-link">Como Funciona</a>
   <a href="#contato" class="mob-link">Contato</a>
-  <a href="https://wa.me/5531999662025" class="btn btn-wa" style="margin-top:12px;">Agendar Avaliação</a>
+  <a href="https://wa.me/5531999662025" class="btn btn-wa mob-link" style="margin-top:12px;">Agendar Avaliação</a>
 </div>
 
 <!-- HERO -->
@@ -1361,13 +1361,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   'use strict';
   const hdr=document.getElementById('hdr');
   window.addEventListener('scroll',()=>{hdr.classList.toggle('scrolled',window.scrollY>60);},{passive:true});
-  const ham=document.getElementById('hamburger'),mob=document.getElementById('mobMenu'),close=document.getElementById('mobClose');
-  function openMob(){mob.classList.add('open');ham.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';}
-  function closeMob(){mob.classList.remove('open');ham.setAttribute('aria-expanded','false');document.body.style.overflow='';}
+  const ham=document.getElementById('hamburger'),mob=document.getElementById('mobMenu'),mobCloseBtn=document.getElementById('mobClose');
+  function openMob(){mob.classList.add('open');ham.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';document.documentElement.style.overflow='hidden';}
+  function closeMob(){mob.classList.remove('open');ham.setAttribute('aria-expanded','false');document.body.style.overflow='';document.documentElement.style.overflow='';}
   ham.addEventListener('click',openMob);
-  close.addEventListener('click',closeMob);
+  if(mobCloseBtn)mobCloseBtn.addEventListener('click',closeMob);
   mob.querySelectorAll('.mob-link').forEach(a=>a.addEventListener('click',closeMob));
-  mob.addEventListener('keydown',e=>{if(e.key==='Escape')closeMob();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMob();});
+  document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')closeMob();});
   const revEls=document.querySelectorAll('.reveal');
   const obs=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');obs.unobserve(e.target);}});},{threshold:0.1,rootMargin:'0px 0px -40px 0px'});
   revEls.forEach(el=>obs.observe(el));
