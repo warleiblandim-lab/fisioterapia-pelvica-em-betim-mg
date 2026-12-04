@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://michellefisiopelvica.com.br/sitemap.xml
